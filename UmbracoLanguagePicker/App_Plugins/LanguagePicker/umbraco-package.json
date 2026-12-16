@@ -1,7 +1,7 @@
 {
   "$schema": "../../umbraco-package-schema.json",
   "name": "UmbracoLanguagePicker",
-  "version": "17.0.0",
+  "version": "19.0.0",
   "extensions": [
     {
       "type": "propertyEditorUi",
